@@ -1,0 +1,147 @@
+{
+ "dagen": {
+  "wo": [
+   [
+    "",
+    "Wandeling naar Trastevere",
+    "wandel"
+   ]
+  ],
+  "do": [
+   [
+    "",
+    "San Clemente",
+    "clemente"
+   ],
+   [
+    "",
+    "San Pietro in Vincoli, de Mozes van Michelangelo",
+    "vincoli"
+   ],
+   [
+    "",
+    "Colosseum",
+    "colosseum"
+   ],
+   [
+    "",
+    "Lunch op de Palatijn",
+    "palatijn"
+   ],
+   [
+    "",
+    "Forum Romanum",
+    "forum"
+   ]
+  ],
+  "vr": [
+   [
+    "",
+    "Santa Maria della Vittoria",
+    "vittoria",
+    "3"
+   ],
+   [
+    "",
+    "Galleria Borghese",
+    "borghese",
+    "3"
+   ],
+   [
+    "",
+    "Van Popolo naar de Trevifontein",
+    "centrum"
+   ],
+   [
+    "",
+    "Vrije tijd",
+    "vrij"
+   ]
+  ],
+  "za": [
+   [
+    "",
+    "Fietstocht, van het aquaduct naar de catacomben",
+    "appia1",
+    "1"
+   ],
+   [
+    "",
+    "Fietstocht, van de catacomben naar het aquaduct",
+    "appia2",
+    "2"
+   ],
+   [
+    "",
+    "Keuzeactiviteit",
+    "",
+    "3"
+   ]
+  ],
+  "zo": [
+   [
+    "",
+    "Fietstocht",
+    "appia3",
+    "3"
+   ],
+   [
+    "",
+    "Keuzeactiviteit",
+    "",
+    "12"
+   ],
+   [
+    "",
+    "Keuze: Palazzo Valentini",
+    "valentini",
+    "12"
+   ],
+   [
+    "",
+    "Vrij eten aan Piazza Navona",
+    "navona"
+   ]
+  ],
+  "ma": [
+   [
+    "",
+    "Stadswandeling in het centrum",
+    "stad"
+   ],
+   [
+    "",
+    "Samen lunchen"
+   ],
+   [
+    "",
+    "Vrije namiddag of keuzeactiviteit",
+    "vrij"
+   ]
+  ],
+  "di": [
+   [
+    "",
+    "Sint-Pieter",
+    "pieter"
+   ],
+   [
+    "",
+    "Lunch"
+   ],
+   [
+    "",
+    "Op weg naar huis",
+    "slot"
+   ]
+  ]
+ },
+ "berichten": [
+  {
+   "id": "2027-01-02T14:23",
+   "t": "Dit is een proefbericht. Zo zien leerlingen een wijziging in het programma als jullie in Rome zijn.",
+   "tot": "2027-01-06",
+   "dag": "do"
+  }
+ ]
+}
